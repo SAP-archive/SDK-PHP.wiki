@@ -32,15 +32,10 @@ An instance of the Conversation class provides each of the following attributes:
 | ------------- |:------:| :-------------------------|
 | reply()       |        | String: the first reply   |
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
+```php
+$res = $client->textConverse(YOUR_TEXT);
 
-    var reply = res.reply()
-
-    console.log(reply)
-
-  })
+$reply = $res->reply();
 ```
 
 ## Get the first next action
@@ -49,15 +44,10 @@ client.textConverse(YOUR_TEXT)
 | ------------- |:------:| :---------------------------- |
 | next_action() |        | String: the first next action |
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
+```php
+$res = $client->textConverse(YOUR_TEXT);
 
-    var action = res.next_action()
-
-    console.log(action)
-
-  })
+$action = $res->next_action();
 ```
 
 ## Join all the replies
@@ -68,17 +58,12 @@ client.textConverse(YOUR_TEXT)
 
 If there is no sep parameter provided, the replies will be joined with a space.
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
+```php
+$res = $client->textConverse(YOUR_TEXT);
 
-    var replyJoinedBySpace = res.joinedReplies()
+$replyJoinedBySpace = $res->joinedReplies();
 
-    var replyJoinedByNewline = res.joinedReplies('\n')
-
-    // Do your code
-
-  })
+$replyJoinedByNewLine = $res->joinedReplies('\n')
 ```
 
 ## Get the memory
@@ -89,17 +74,15 @@ client.textConverse(YOUR_TEXT)
 
 If there is no key parameter provided, the entire memory is returned
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
+```php
+$res = $client->textConverse(YOUR_TEXT);
 
-    var city = res.getMemory('city')
+$city = $res->memory('city');
 
-    if (city.value === 'Paris') {
-      // Do your code
-    }
+if (city->value === 'Paris') {
+ // Do your code
+}
 
-  })
 ```
 
 # Static methods
@@ -113,18 +96,11 @@ setMemory(token, conversation_token, { key: {value} })
 This method allows you to modify the memory of a conversation.
 Please note that you can only set the value that has an existing key in the conversation on the platform.
 
-```javascript
-// Example to set a city object in the memory
-Conversation.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, { city: { value: 'Paris' } })
-
-// Example to set an ingredient object in the memory
-Conversation.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, {
-  ingredient: {
-    value: 'asparagus',
-    type: 'vegetable',
-    season: 'spring',
-  }
-})
+```php
+$obj = (Object) [
+  'Location' => 'Berlin',
+]
+Conversation::setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, $obj)
 
 ```
 
@@ -134,12 +110,13 @@ resetMemory(token, conversation_token, key)
 
 This method allows you to reset a specific field in the memory of a conversation.
 
-```javascript
+```php
 // Example to reset the city object in memory
-Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
+Conversation::resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
 
 // Example to reset the whole memory
-Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
+Conversation::setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
+
 ```
 
 ## Reset the conversation
@@ -148,7 +125,10 @@ resetConversation(token, conversation_token)
 
 This method allows you to reset the entire conversation, from its memory to its action already done.
 
-```javascript
+```php
+
 // Reset the conversation
-Conversation.resetConversation(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
+Conversation::resetConversation(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
+
+
 ```
