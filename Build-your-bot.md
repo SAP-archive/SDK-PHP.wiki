@@ -70,14 +70,6 @@ The Conversation class provides a lot more attributes and methods - like static 
 
 You can also start a conversation with a default memory by passing it as an optional parameter to text_converse.
 
-## Connect
-
-Here is a list of our starter kits, to help you connect your bot to a channel:
-* [Kik](https://github.com/RecastAI/bot-kik)
-* [Slack](https://github.com/RecastAI/bot-slack)
-* [Messenger](https://github.com/RecastAI/bot-messenger)
-* [Microsoft Bot Connector](https://github.com/RecastAI/bot-microsoft-connector)
-
 # More
 
 For more information, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
