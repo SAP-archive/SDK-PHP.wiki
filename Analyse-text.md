@@ -2,7 +2,7 @@ You can use the [Recast.AI](https://recast.ai) API to analyse your text or your 
 
 # Usage
 
-Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) instance, as showed on [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client).
+Start by instantiating a [Client](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client) instance, as showed on [this page](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client).
 
 ```php
 <?php
@@ -14,7 +14,7 @@ $client = new Client(YOUR_TOKEN, YOUR_LANGUAGE);
 
 ## Text analyse
 
-Use the textRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) object containing the enriched entities extracted from your text, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response)).
+Use the textRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-PHP/wiki/Class-Response) object containing the enriched entities extracted from your text, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-PHP/wiki/Class-Response)).
 
 Please note that the length of the text is limited to 256 chars by call.
 
@@ -29,7 +29,7 @@ $location = $res->all('location');
 
 ## Audio analyse
 
-Use the fileRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) object containing the enriched entities extracted from your audio file, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response)).
+Use the fileRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-PHP/wiki/Class-Response) object containing the enriched entities extracted from your audio file, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-PHP/wiki/Class-Response)).
 
 Please note that the length of the audio is limited to 10 seconds by call.
 
