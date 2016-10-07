@@ -29,17 +29,16 @@ An instance of the Response class provides each of the following attributes:
 | ------------- |:------:| :-------------------------|
 | intent()      |        | Object: the first detected intent |
 
-```javascript
-client.textRequest(YOUR_TEXT)
-  .then(function(res) {
+```php
 
-    var intent = res.intent()
+<?php
+$res = $client->textRequest(YOUR_TEXT);
 
-    if (intent.slug === 'geetings' && intent.confidence > 0.7) {
-      // Do your code
-    }
-
-  })
+$intent = $res->intent();
+if (intent->slug === 'greetings' && intent->confidence > 0.7) {
+  // Do your code
+}
+?>
 ```
 
 ## Get one entity
@@ -48,13 +47,12 @@ client.textRequest(YOUR_TEXT)
 | ------------- |:-------------:| :-------------------------|
 | get(name)     | name: String  | Entity: the first Entity matched  |
 
-```javascript
-client.textRequest(YOUR_TEXT)
-  .then(function(res) {
+```php
+<?php
+$res = $client->textRequest(YOUR_TEXT);
 
-    var location = res.get('location')
-
-  })
+$location = $res->get('location');
+?>
 ```
 
 ## Get all entities matching name
@@ -63,13 +61,12 @@ client.textRequest(YOUR_TEXT)
 | ------------- |:-------------:| :-------------------------|
 | all(name)     | name: String  | Array[Entity]: all the Entities matched  |
 
-```javascript
-client.textRequest(YOUR_TEXT)
-  .then(function(res) {
+```php
+<?php
+$res = $client->textRequest(YOUR_TEXT);
 
-    var locations = res.all('location')
-
-  })
+$locations = $res->all('location');
+?>
 ```
 
 ## Act helpers
