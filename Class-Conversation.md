@@ -2,7 +2,7 @@
 
 An instance of Conversation is generated after a call to the textConverse client method.
 
-If you need more information on how to use it, check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot).
+If you need more information on how to use it, check [this page](https://github.com/RecastAI/SDK-PHP/wiki/Build-your-bot).
 
 # Attributes
 
