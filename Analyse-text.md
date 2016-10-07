@@ -23,7 +23,7 @@ Please note that the length of the text is limited to 256 chars by call.
 $res = $client->textRequest(YOUR_TEXT);
 
 $intent = $res->intent();
-$location = $res.all('location');
+$location = $res->all('location');
 ?>
 ```
 
@@ -38,7 +38,7 @@ Please note that the length of the audio is limited to 10 seconds by call.
 $res = $client->fileRequest(YOUR_FILE);
 
 $intent = $res->intent();
-$location = $res.all('location');
+$location = $res->all('location');
 ?>
 ```
 
