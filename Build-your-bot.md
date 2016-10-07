@@ -4,7 +4,7 @@ Once you have created your bot on the [platform](https://recast.ai) and built yo
 
 # Usage
 
-Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) instance, as showed in [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client).
+Start by instantiating a [Client](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client) instance, as showed in [this page](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client).
 
 ```php
 <?php
