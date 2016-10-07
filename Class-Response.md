@@ -30,7 +30,6 @@ An instance of the Response class provides each of the following attributes:
 | intent()      |        | Object: the first detected intent |
 
 ```php
-
 <?php
 $res = $client->textRequest(YOUR_TEXT);
 
