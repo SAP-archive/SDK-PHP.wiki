@@ -1,6 +1,6 @@
 # Instantiation
 
-A Response is generated after a call to either textRequest or fileRequest [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) methods.
+A Response is generated after a call to either textRequest or fileRequest [Client](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client) methods.
 
 # Attributes
 
