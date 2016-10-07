@@ -35,7 +35,7 @@ An instance of the Client class provides each of the following attributes:
 
 textConverse(text, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, conversationToken: YOUR_CONVERSATION_TOKEN, memory: YOUR_MEMORY, proxy: YOUR_PROXY_URL })
 
-Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information on how to use this method.
+Please check [this page](https://github.com/RecastAI/SDK-PHP/wiki/Build-your-bot) to get more information on how to use this method.
 
 If you pass a token or a language in the options parameter, it will override your default client language or token.
 You can pass a proxy url in the options if needed.
@@ -56,7 +56,7 @@ __If a language is provided:__ the language you've given is used for processing 
 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
 
-__If a conversation_token is provided:__ Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information
+__If a conversation_token is provided:__ Please check [this page](https://github.com/RecastAI/SDK-PHP/wiki/Build-your-bot) to get more information
 
 ## Text Request
 
