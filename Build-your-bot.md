@@ -6,94 +6,57 @@ Once you have created your bot on the [platform](https://recast.ai) and built yo
 
 Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) instance, as showed in [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client).
 
-#### ES5
-```javascript
-var recastai = require('recastai')
+```php
+<?php
+use client\Client;
 
-var client = new recastai.Client(YOUR_TEXT, YOUR_LANGUAGE)
-```
-
-#### ES6
-```javascript
-import { Client } from 'recastai'
-
-const client = new Client(YOUR_TEXT, YOUR_LANGUAGE)
+$client = new Client(YOUR_TOKEN, YOUR_LANGUAGE);
+?>
 ```
 
 ## Converse
 
 You can then interact with it using the textConverse method, as follows:
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
-    // get the next reply your bot can respond
-    var reply = res.reply()
 
-    console.log(reply)
+```php
+<?php
+$res = $client->textConverse(YOUR_TEXT);
 
-    // Do your code
-  }).catch(function(err) {
-    // Handle error
-  })
+$reply = $res->reply();
+var_dump($reply);
+?>
 ```
 
 ### Conversation Token
 
 Each time you want to start a new conversation, just call textConverse without the optional conversationToken parameter. In the response, you'll receive a new conversationToken, corresponding to a fresh new conversation.
 
-#### Note that you can also pass your own conversationToken. It can be useful if you use a channel that already provides you unique conversation tokens.
-
-```javascript
-var myConversationToken = null
-
-client.textConverse('I live in Paris.')
-   .then(function(res) {
-     
-   // get the conversationToken
-   myConversationToken = res.conversationToken
-   
-   // Do your code 
-   }).catch(function(err) { 
-    // handle the error  
-   })
-```
-
 Then, you can pass it to the following textConverse calls to continue the previously started conversation and benefit from the informations already extracted.
 
-```javascript
-client.textConverse('What is the weather?', { conversationToken: myConversationToken })
-  .then(function(res) {
 
-    // get the location variable set at the previous call of textConverse
-    var location = res.getMemory('location')
+```php
+<?php
+$res = $client->textConverse(YOUR_TEXT, YOUR_CONVERSATION_TOKEN);
 
-    // Do your code
-  }).catch(function(err) {
-    // handle the error 
-  })
+$location = $res->getMemory('location');
+?>
 ```
 
 ### Action
 
 In the response you get from calling textConverse, you can access action objects as follows:
 
-```javascript
-client.textConverse("What's the weather in Paris?")
-  .then(function(res) {
 
-    // get the action from the response
-    var action = res.action
+```php
+<?php
+$res = $client->textConverse(YOUR_TEXT);
 
-    // or the next actions
-    var actions = res.next_actions
-   
-    // if the action is done...
-    if (action && action.done) {
-      // ...make a call to a weather API
-    }
+$action = $res->action();
+$actions = $res->nextActions();
 
-  })
+if ($action && $action->done) {
+?>
 ```
 
 An action is a wrapper around the intent detected, and contains, along with a slug and a reply, a boolean called 'done' that you can use to check if the current action is complete or not (if there's a missing knowledge for example).
