@@ -30,6 +30,7 @@ An instance of the Response class provides each of the following attributes:
 | intent()      |        | Object: the first detected intent |
 
 ```php
+
 <?php
 $res = $client->textRequest(YOUR_TEXT);
 
@@ -47,6 +48,7 @@ if (intent->slug === 'greetings' && intent->confidence > 0.7) {
 | get(name)     | name: String  | Entity: the first Entity matched  |
 
 ```php
+
 <?php
 $res = $client->textRequest(YOUR_TEXT);
 
@@ -61,6 +63,7 @@ $location = $res->get('location');
 | all(name)     | name: String  | Array[Entity]: all the Entities matched  |
 
 ```php
+
 <?php
 $res = $client->textRequest(YOUR_TEXT);
 
