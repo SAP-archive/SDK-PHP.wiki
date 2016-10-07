@@ -8,7 +8,7 @@ $client = new Client(YOUR_TOKEN, YOUR_LANGUAGE);
 
 __Your tokens:__
 
-[token]: https://github.com/RecastAI/SDK-PHP/blob/master/misc/recast-ai-tokens.png "Tokens"
+[token]: https://github.com/RecastAI/SDK-PHP/blob/develop/misc/recast-ai-tokens.png "Tokens"
 
 ![alt text][token]
 
