@@ -2,8 +2,8 @@
 
 The Client can be instantiated with a token and a language (both optional).
 
-```javascript
-var client = new recastai.Client(YOUR_TOKEN, YOUR_LANGUAGE)
+```php
+$client = new Client(YOUR_TOKEN, YOUR_LANGUAGE);
 ```
 
 __Your tokens:__
@@ -16,7 +16,7 @@ __Your tokens:__
 
 __Your language__
 ```javascript
-var client = new recastai.Client(YOUR_TOKEN, 'en')
+$client = new Client(YOUR_TOKEN, 'en');
 ```
 *The language is a lowercase 639-1 isocode.*
 
@@ -40,24 +40,16 @@ Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-
 If you pass a token or a language in the options parameter, it will override your default client language or token.
 You can pass a proxy url in the options if needed.
 
-```javascript
-client.textConverse(YOUR_TEXT)
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
+```php
+$res = $client->textConverse(YOUR_TEXT);
+
 ```
 
-```javascript
+```php
 // With optional parameters
 
-client.textConverse(YOUR_TEXT, { conversationToken: YOUR_CONVERSATION_TOKEN })
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
+$res = $client->textRequest(YOUR_TEXT, YOUR_CONVERSATION_TOKEN);
+
 ```
 
 __If a language is provided:__ the language you've given is used for processing if your bot has expressions for it, else your bot's primary language is used.
@@ -73,24 +65,14 @@ textRequest(text, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy:
 If you pass a token or a language in the options parameter, it will override your default client language or token.
 You can pass a proxy url in the options if needed.
 
-```javascript
-client.textRequest(YOUR_TEXT)
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
+```php
+$res = $client->textRequest(YOUR_TEXT);
+
 ```
 
-```javascript
-// With optional parameters
+```php
+$res = $client->textRequest(YOUR_TEXT, YOUR_LANGUAGE);
 
-client.textRequest(YOUR_TOKEN, { language: YOUR_LANGUAGE })
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
 ```
 
 __If a language is provided:__ the language you've given is used for processing if your bot has expressions for it, else your bot's primary language is used.
@@ -107,24 +89,20 @@ You can pass a proxy url in the options if needed.
 
 __file format: .wav__
 
-```javascript
-client.fileRequest('myFile.wav')
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
+```php
+$res = $client->fileRequest(YOUR_FILE_WAV);
+
 ```
 
-```javascript
+```php
 // With optional parameters
 
-client.fileRequest('myFile.wav', { token: YOUR_TOKEN, language: YOUR_LANGUAGE })
-  .then(function(res) => {
-    // Do your code
-  }).catch(function(err) => {
-    // Handle error
-  })
+$obj = (Object) [
+  'token' => YOUR_TOKEN,
+  'language' => YOUR_LANGUAGE,
+]
+
+$res = $client->fileRequest(YOUR_FILE_WAV, $obj);
 ```
 
 __If a language is provided:__
