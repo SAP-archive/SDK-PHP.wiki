@@ -15,29 +15,26 @@ The full list can be found there: [man.recast.ai](https://man.recast.ai/#list-of
 
 ```javascript
 // With the textConverse method
-client.textConverse(YOUR_TEXT)
-  .then(function(res) {
+<?php
+$res = $client->textConverse(YOUR_TEXT);
 
-    var location = res.get('location')
-
-    console.log(location.raw)
-  })
+$location = $res->get('location');
+var_dump($reply->raw);
+?>
 
 // With the textRequest method
-client.textRequest(YOUR_TEXT)
-  .then(function(res) {
+<?php
+$res = $client->textRequest(YOUR_TEXT);
 
-    var location = res.get('datetime')
-
-    console.log(location.value)
-  })
+$location = $res->get('location');
+var_dump($reply->value);
+?>
 
 // With the fileRequest method
-client.fileRequest(YOUR_FILE)
-  .then(function(res) {
+<?php
+$res = $client->fileRequest(YOUR_TEXT);
 
-    var location = res.get('person')
-
-    console.log(location.value)
-  })
+$location = $res->get('location');
+var_dump($reply->value);
+?>
 ```
