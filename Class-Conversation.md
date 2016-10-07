@@ -91,14 +91,16 @@ The Conversation class provides three static methods
 
 ## Set the memory
 
-setMemory(token, conversation_token, { key: {value} })
+setMemory(token, conversation_token, { key: { attribute: value } })
 
 This method allows you to modify the memory of a conversation.
 Please note that you can only set the value that has an existing key in the conversation on the platform.
 
 ```php
 $obj = (Object) [
-  'Location' => 'Berlin',
+  'Location' => (Object) [
+    'value' => 'Paris',
+  ],
 ]
 Conversation::setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, $obj)
 
