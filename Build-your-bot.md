@@ -8,9 +8,9 @@ Start by instantiating a [Client](https://github.com/RecastAI/SDK-PHP/wiki/Class
 
 ```php
 <?php
-use client\Client;
+require './vendor/recastai/sdk-php/src/client.php';
 
-$client = new Client(YOUR_TOKEN, YOUR_LANGUAGE);
+$client = new client\Client(YOUR_TOKEN, YOUR_LANGUAGE);
 ?>
 ```
 
