@@ -79,7 +79,7 @@ $res = $client->textConverse(YOUR_TEXT);
 
 $city = $res->memory('city');
 
-if (city->value === 'Paris') {
+if (city->raw === 'Paris') {
  // Do your code
 }
 
