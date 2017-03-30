@@ -1,36 +1,44 @@
 # Recast.AI - SDK PHP
 
-[logo]: https://github.com/RecastAI/SDK-PHP/blob/develop/misc/logo-inline.png "Recast.AI"
-
-![alt text][logo]
-
 Recast.AI official SDK in PHP
 
 ## Synospis
 
 This module is a wrapper around the [Recast.AI](https://recast.ai) API, and allows you to:
-* [build a bot](https://github.com/RecastAI/SDK-PHP/wiki/Build-your-bot)
-* [analyze your text](https://github.com/RecastAI/SDK-PHP/wiki/Analyse-text)
+* [Analyse your text](https://github.com/RecastAI/SDK-PHP/wiki/01---Analyse-text)
+* [Manage your conversation](https://github.com/RecastAI/SDK-PHP/wiki/02---Manage-conversation)
+* [Receive and send messages](https://github.com/RecastAI/SDK-PHP/wiki/03--Receive-and-send-messages)
 
 ## Installation
 
+Install the package using npm, as shown below:
 ```bash
 composer require recastai/sdk-php
 ```
 
-## Documentation
+You can now use the SDK in your code.
 
-You can find the full documentation [here](https://github.com/RecastAI/SDK-PHP/wiki).
+Using the entire SDK:
+```php
+<?php
+require_once __DIR__ . '/vendor/autoload.php';
 
-## Specs
+use RecastAI\Client;
 
-### Classes
+$client = new Client('YOUR_TOKEN');
+```
 
-This module contains 5 classes, as follows:
+Extracting one single API:
+```php
+<?php
+require_once __DIR__ . '/vendor/autoload.php';
 
-* [Client](https://github.com/RecastAI/SDK-PHP/wiki/Class-Client) is the client allowing you to make requests.
-* [Response](https://github.com/RecastAI/SDK-PHP/wiki/Class-Response) wraps the response from a call to [Recast.AI](https://recast.ai) API with the text\_request or file\_request Client methods.
-* [Conversation](https://github.com/RecastAI/SDK-PHP/wiki/Class-Conversation) wraps the response from a call to [Recast.AI](https://recast.ai) API with the text\_converse Client method.
-* [Entity](https://github.com/RecastAI/SDK-PHP/wiki/Class-Entity) represents an entity extracted from an input.
+use RecastAI\Client;
 
-Don't hesitate to dive into the code :)
+$request = Client::Request('YOUR_TOKEN');
+$connect = Client::Connect('YOUR_TOKEN');
+```
+
+## More
+
+You can view the whole API reference at [man.recast.ai](https://man.recast.ai).
