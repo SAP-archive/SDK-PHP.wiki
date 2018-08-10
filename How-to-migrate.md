@@ -34,7 +34,6 @@ We have also changed the name of some methods, so they are more friendly and ref
 | Before          | Now 🚀       |
 | --------------- | ------------ |
 | textRequest     | analyseText  |
-| fileRequest     | analyseFile  |
 | textConverse    | converseText |
 
 Check [here]() if you want more details on the **request** API, and [here]() if you're more interested in the **converse** API.
