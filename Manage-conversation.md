@@ -65,6 +65,35 @@ $location = $response->getMemory('location')
 // Do your code
 ```
 
+#### Optional parameter
+
+You can specify a proxy to your request
+
+```php
+<?php
+$response = $request->converseText('YOUR_TEXT', ['conversation_token' => 'my_conversation_token', 'proxy' => 'my_proxy' ]);
+
+// Do your code
+```
+
+If you want to start a conversation and fill your bot memory, you can
+pass an optional parameter *memory*, as follows
+
+```php
+<?php
+$memory = (object)[
+  'ingredient' => (object)[
+    'value' => 'asparagus',
+    'type' => 'vegetable',
+    'season' => 'spring',
+  ]
+];
+
+$response = $request->converseText('YOUR_TEXT', ['conversation_token' => 'my_conversation_token' ], $memory);
+
+// Do your code
+```
+
 #### Action
 
 In the response you get from calling *converseText*, you can access action objects as follows:
