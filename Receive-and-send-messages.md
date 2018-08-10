@@ -95,7 +95,7 @@ function replyMessage ($message) {
     $response = $client->request->converseText($text, [ 'conversation_token' => $conversationToken ]);
 
     // ...extract the reply...
-    $reply = $response->reply()
+    $reply = $response->reply();
 
     // ...and send it back to the channel
     $message->addReply([(object)['type' => 'text', 'content' => $reply]]);
