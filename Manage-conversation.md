@@ -1,6 +1,6 @@
-You can use the [Recast.AI](https://recast.ai) API to bring your bot to life !
+You can use the [SAP Conversational AI](https://cai.tools.sap) API to bring your bot to life !
 
-Once you have created your bot on the [platform](https://recast.ai) and built your conversation flow in the **Build** tab of your bot's page, you can use this SDK to make it interact with the world.
+Once you have created your bot on the [platform](https://cai.tools.sap) and built your conversation flow in the **Build** tab of your bot's page, you can use this SDK to make it interact with the world.
 
 You can jump at the end of this page if you're looking for more detail on the **Conversation** returned by a call to the *converseText* method.
 
@@ -40,7 +40,7 @@ $reply = $response->reply()
 
 Each time you want to start a new conversation, just call *converseText* without the optional conversationToken parameter. In the response, you'll receive a new conversationToken, corresponding to a fresh new conversation.
 
-##### Note that you can also pass your own conversationToken. It can be useful if you use a channel that already provides you unique conversation ids. Check [this section](https://github.com/RecastAI/SDK-NodeJS/wiki/03--Receive-and-send-messages) to see how to get the conversation ids from channels.
+##### Note that you can also pass your own conversationToken. It can be useful if you use a channel that already provides you unique conversation ids. Check [this section](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/03--Receive-and-send-messages) to see how to get the conversation ids from channels.
 
 ```php
 <?php
