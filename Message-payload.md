@@ -1,6 +1,6 @@
 This page contains the different payloads you can send to the /converse endpoint.
 
-If you want more details on the API [here](https://man.recast.ai/#messages-endpoints).
+If you want more details on the API [here](https://cai.tools.sap/docs/api-reference/#messages-endpoints).
 
 ### Button field
 
@@ -11,7 +11,7 @@ Button's types are similar to those of Messenger, you can set one of the followi
 
 ## Payloads
 
-Here's the list of the different payloads you can send. Every payloads work with every channels, even if a carousel will look better on a channel like Messenger than on a SMS-based channel like Twilio or Callr.
+Here's the list of the different payloads you can send. Every payloads work with every channel, even if a carousel will look better on a channel like Messenger than on a SMS-based channel like Twilio or Callr.
 
 ### Text
 
